@@ -573,7 +573,7 @@
   },
   {
     "name": "Ice Valkyrie",
-    "rap": 393277
+    "rap": 396172
   },
   {
     "name": "Black Iron Bucket of Ultimate Pwnage",
@@ -2264,10 +2264,6 @@
     "rap": 46857
   },
   {
-    "name": "ROBLOX Madness Face",
-    "rap": 46856
-  },
-  {
     "name": "Crazy Spiked Hood",
     "rap": 46480
   },
@@ -2286,6 +2282,10 @@
   {
     "name": "Masked Hood of the Midsummers Night Rogue",
     "rap": 45998
+  },
+  {
+    "name": "ROBLOX Madness Face",
+    "rap": 45911
   },
   {
     "name": "Neon Pink Top Hat",
@@ -2353,7 +2353,7 @@
   },
   {
     "name": "Playful Vampire",
-    "rap": 43006
+    "rap": 43295
   },
   {
     "name": "Golden Chakram of the Sky Palace",
@@ -2372,6 +2372,10 @@
     "rap": 42639
   },
   {
+    "name": "Elf Ears",
+    "rap": 42524
+  },
+  {
     "name": "The Maker Fedora",
     "rap": 42427
   },
@@ -2386,10 +2390,6 @@
   {
     "name": "Blue Sparkle Time Bandana",
     "rap": 42295
-  },
-  {
-    "name": "Elf Ears",
-    "rap": 42249
   },
   {
     "name": "Purple Galaxy Gaze",
@@ -2544,6 +2544,10 @@
     "rap": 36603
   },
   {
+    "name": "8-Bit Royal Crown",
+    "rap": 36581
+  },
+  {
     "name": "Laser Red Riding Hood",
     "rap": 36570
   },
@@ -2578,10 +2582,6 @@
   {
     "name": "Fortune Teller",
     "rap": 35755
-  },
-  {
-    "name": "8-Bit Royal Crown",
-    "rap": 35637
   },
   {
     "name": "Ceremonial Guard of the Duke of the Federation",
@@ -2876,12 +2876,12 @@
     "rap": 28911
   },
   {
-    "name": "Ocherous Katana of the Setting Sun",
-    "rap": 28708
+    "name": "The Raven",
+    "rap": 28822
   },
   {
-    "name": "The Raven",
-    "rap": 28692
+    "name": "Ocherous Katana of the Setting Sun",
+    "rap": 28708
   },
   {
     "name": "Ruby Shades",
@@ -3064,6 +3064,10 @@
     "rap": 25567
   },
   {
+    "name": "Adurite Fedora with Black Iron Accent",
+    "rap": 25566
+  },
+  {
     "name": "Official's Hat",
     "rap": 25516
   },
@@ -3074,10 +3078,6 @@
   {
     "name": "Tentacles Junior",
     "rap": 25446
-  },
-  {
-    "name": "Adurite Fedora with Black Iron Accent",
-    "rap": 25406
   },
   {
     "name": "Sorcus' Sword of Judgement",
@@ -3189,7 +3189,7 @@
   },
   {
     "name": "8-Bit Clockwork Shades",
-    "rap": 24100
+    "rap": 24140
   },
   {
     "name": "LOLEARTH",
@@ -3336,6 +3336,10 @@
     "rap": 21920
   },
   {
+    "name": "Blue Inferno Skull",
+    "rap": 21893
+  },
+  {
     "name": "Clown School Dropout",
     "rap": 21827
   },
@@ -3346,10 +3350,6 @@
   {
     "name": "Adurite Antlers",
     "rap": 21824
-  },
-  {
-    "name": "Blue Inferno Skull",
-    "rap": 21770
   },
   {
     "name": "Zeus's Lightning Bolt Staff",
@@ -3992,12 +3992,12 @@
     "rap": 14529
   },
   {
-    "name": "Intergalactic Bunny",
-    "rap": 14491
+    "name": "Black Iron Antlers",
+    "rap": 14516
   },
   {
-    "name": "Black Iron Antlers",
-    "rap": 14462
+    "name": "Intergalactic Bunny",
+    "rap": 14491
   },
   {
     "name": "iLift",
@@ -4493,7 +4493,7 @@
   },
   {
     "name": "8-Bit HP Bar",
-    "rap": 11340
+    "rap": 11371
   },
   {
     "name": "Dark Chocolate Top Hat",
@@ -4640,10 +4640,6 @@
     "rap": 10528
   },
   {
-    "name": "Clockwork's Golden Shades",
-    "rap": 10527
-  },
-  {
     "name": "Neon Trihawk",
     "rap": 10518
   },
@@ -4670,6 +4666,10 @@
   {
     "name": "Steampunk Lincoln",
     "rap": 10475
+  },
+  {
+    "name": "Clockwork's Golden Shades",
+    "rap": 10467
   },
   {
     "name": "Steampunk Cowboy",
@@ -4712,10 +4712,6 @@
     "rap": 10270
   },
   {
-    "name": "Gilded Wings of Glory ",
-    "rap": 10242
-  },
-  {
     "name": "The Arabian Nights",
     "rap": 10223
   },
@@ -4734,6 +4730,10 @@
   {
     "name": "White Beanie with Rainbow Hair",
     "rap": 10134
+  },
+  {
+    "name": "Gilded Wings of Glory ",
+    "rap": 10118
   },
   {
     "name": "Da Money ",
@@ -4765,7 +4765,7 @@
   },
   {
     "name": "Pinstripe Fedora",
-    "rap": 9888
+    "rap": 9926
   },
   {
     "name": "Piano Man Bowler",
@@ -4820,16 +4820,16 @@
     "rap": 9544
   },
   {
-    "name": "Neon Green Beautiful Hair",
-    "rap": 9506
-  },
-  {
     "name": "Holly Jolly Bow Tie",
     "rap": 9497
   },
   {
     "name": "Double Damage Frog",
     "rap": 9495
+  },
+  {
+    "name": "Red Ear Flap Hat",
+    "rap": 9461
   },
   {
     "name": "Tornado Hat",
@@ -4854,6 +4854,10 @@
   {
     "name": "NARS Lip Crossbody Bag 1.0",
     "rap": 9369
+  },
+  {
+    "name": "Neon Green Beautiful Hair",
+    "rap": 9355
   },
   {
     "name": "General Turtle",
@@ -4912,12 +4916,12 @@
     "rap": 8933
   },
   {
-    "name": "Purple Starface ",
-    "rap": 8918
+    "name": "Rubber Duckie",
+    "rap": 8925
   },
   {
-    "name": "Rubber Duckie",
-    "rap": 8884
+    "name": "Purple Starface ",
+    "rap": 8918
   },
   {
     "name": "Irish Gentleman",
@@ -4944,16 +4948,12 @@
     "rap": 8823
   },
   {
-    "name": "Red Ear Flap Hat",
-    "rap": 8821
+    "name": "Snowflake Eyes",
+    "rap": 8816
   },
   {
     "name": "The King's Steward",
     "rap": 8807
-  },
-  {
-    "name": "Snowflake Eyes",
-    "rap": 8797
   },
   {
     "name": "Bucket",
@@ -4984,6 +4984,10 @@
     "rap": 8721
   },
   {
+    "name": "8-Bit Tabby Cat",
+    "rap": 8718
+  },
+  {
     "name": "Solemn Dark One",
     "rap": 8709
   },
@@ -4994,10 +4998,6 @@
   {
     "name": "Purple Alien",
     "rap": 8687
-  },
-  {
-    "name": "8-Bit Tabby Cat",
-    "rap": 8675
   },
   {
     "name": "Orbital Violin Strike",
@@ -5248,6 +5248,10 @@
     "rap": 7661
   },
   {
+    "name": "Vans x Stranger Things Portable Cassette Player",
+    "rap": 7652
+  },
+  {
     "name": "Dance Police",
     "rap": 7647
   },
@@ -5265,7 +5269,7 @@
   },
   {
     "name": "Silverthorn Antlers",
-    "rap": 7535
+    "rap": 7522
   },
   {
     "name": "WWII General's Helmet (Limited Edition)",
@@ -5290,10 +5294,6 @@
   {
     "name": "Living Art: Number Four",
     "rap": 7470
-  },
-  {
-    "name": "Vans x Stranger Things Portable Cassette Player",
-    "rap": 7454
   },
   {
     "name": "Steampunk Cadet",
@@ -5352,10 +5352,6 @@
     "rap": 7154
   },
   {
-    "name": "Fall Fairy ",
-    "rap": 7154
-  },
-  {
     "name": "Spam Cannon",
     "rap": 7150
   },
@@ -5365,6 +5361,10 @@
   },
   {
     "name": "Oak Avenger",
+    "rap": 7138
+  },
+  {
+    "name": "Fall Fairy ",
     "rap": 7138
   },
   {
@@ -5388,6 +5388,10 @@
     "rap": 7073
   },
   {
+    "name": "8-Bit Extra Life",
+    "rap": 7073
+  },
+  {
     "name": "Dancing Strawberry",
     "rap": 7060
   },
@@ -5397,10 +5401,6 @@
   },
   {
     "name": "Rainbow Lost Boy",
-    "rap": 7033
-  },
-  {
-    "name": "8-Bit Extra Life",
     "rap": 7033
   },
   {
@@ -5573,7 +5573,7 @@
   },
   {
     "name": "Autumn Leaf Blower Backpack",
-    "rap": 6533
+    "rap": 6530
   },
   {
     "name": "Rosey Smile ",
@@ -5626,6 +5626,10 @@
   {
     "name": "Head Extension",
     "rap": 6329
+  },
+  {
+    "name": "Cool Story Bro Tie",
+    "rap": 6297
   },
   {
     "name": "Classic ROBLOX Viking Helm",
@@ -5788,16 +5792,8 @@
     "rap": 5848
   },
   {
-    "name": "Cool Story Bro Tie",
-    "rap": 5838
-  },
-  {
     "name": "So Super Excited - Blue",
     "rap": 5816
-  },
-  {
-    "name": "Gold Clockwork Headphones",
-    "rap": 5812
   },
   {
     "name": "Pink Mermaid Princess",
@@ -5828,8 +5824,12 @@
     "rap": 5777
   },
   {
+    "name": "Red Chill",
+    "rap": 5770
+  },
+  {
     "name": "Perfectly Legitimate Business Hat",
-    "rap": 5758
+    "rap": 5764
   },
   {
     "name": "Steam of Columbia",
@@ -5840,8 +5840,8 @@
     "rap": 5742
   },
   {
-    "name": "Red Chill",
-    "rap": 5733
+    "name": "Gold Clockwork Headphones",
+    "rap": 5734
   },
   {
     "name": "Crimson Periastron Crown",
@@ -5862,6 +5862,10 @@
   {
     "name": "Watermelon Helm",
     "rap": 5662
+  },
+  {
+    "name": "Performance Keychain",
+    "rap": 5655
   },
   {
     "name": "The Bright One ",
@@ -5892,20 +5896,20 @@
     "rap": 5581
   },
   {
-    "name": "Performance Keychain",
-    "rap": 5578
-  },
-  {
     "name": "Kid Robot ",
     "rap": 5574
+  },
+  {
+    "name": "Conductor's Gold Pocket Watch",
+    "rap": 5569
   },
   {
     "name": "In Her Majesty's Service",
     "rap": 5553
   },
   {
-    "name": "Conductor's Gold Pocket Watch",
-    "rap": 5553
+    "name": "Blade of Frozen Fury",
+    "rap": 5550
   },
   {
     "name": "Kitty Monster",
@@ -5917,7 +5921,7 @@
   },
   {
     "name": "Blue Traffic Cone",
-    "rap": 5545
+    "rap": 5541
   },
   {
     "name": "Sinister P.",
@@ -5960,10 +5964,6 @@
     "rap": 5500
   },
   {
-    "name": "Blade of Frozen Fury",
-    "rap": 5492
-  },
-  {
     "name": "Riddling Skull Sword",
     "rap": 5484
   },
@@ -5989,7 +5989,7 @@
   },
   {
     "name": "Flaming Pink Horned Helmet",
-    "rap": 5397
+    "rap": 5371
   },
   {
     "name": "Gigantohorns",
@@ -6042,6 +6042,10 @@
   {
     "name": "Knight King",
     "rap": 5318
+  },
+  {
+    "name": "Bull Moose Sympathizer",
+    "rap": 5306
   },
   {
     "name": "Fuzzy Snowman Hat",
@@ -6098,10 +6102,6 @@
   {
     "name": "Cyborg Soldier",
     "rap": 5240
-  },
-  {
-    "name": "Bull Moose Sympathizer",
-    "rap": 5234
   },
   {
     "name": "Toothy Cap",
@@ -6281,7 +6281,7 @@
   },
   {
     "name": "Rainboa",
-    "rap": 4884
+    "rap": 4875
   },
   {
     "name": "Gilded Warrior",
@@ -6420,10 +6420,6 @@
     "rap": 4612
   },
   {
-    "name": "Folded Robux Viking Helmet",
-    "rap": 4611
-  },
-  {
     "name": "Sapphire Vision Visor",
     "rap": 4603
   },
@@ -6474,6 +6470,10 @@
   {
     "name": "Bombastic Swordpack",
     "rap": 4517
+  },
+  {
+    "name": "Folded Robux Viking Helmet",
+    "rap": 4497
   },
   {
     "name": "Laser Beam Mohawk",
@@ -6552,20 +6552,20 @@
     "rap": 4389
   },
   {
-    "name": "Dark Guardian Angel",
-    "rap": 4383
+    "name": "Lord of the Buxeration",
+    "rap": 4388
   },
   {
     "name": "Pocket Top Hat",
     "rap": 4379
   },
   {
-    "name": "Zombie Grip Bomb",
-    "rap": 4373
+    "name": "Dark Guardian Angel",
+    "rap": 4378
   },
   {
-    "name": "Lord of the Buxeration",
-    "rap": 4367
+    "name": "Zombie Grip Bomb",
+    "rap": 4373
   },
   {
     "name": "Viridian Visor",
@@ -6676,6 +6676,10 @@
     "rap": 4201
   },
   {
+    "name": "Platinum Eye",
+    "rap": 4192
+  },
+  {
     "name": "Great Northern Conqueror",
     "rap": 4184
   },
@@ -6706,10 +6710,6 @@
   {
     "name": "Steampunk Bunny",
     "rap": 4146
-  },
-  {
-    "name": "Platinum Eye",
-    "rap": 4135
   },
   {
     "name": "Friendly Trusting Smile",
@@ -6772,10 +6772,6 @@
     "rap": 4010
   },
   {
-    "name": "Traffic Cone",
-    "rap": 4006
-  },
-  {
     "name": "Blue Wistful Wink",
     "rap": 4004
   },
@@ -6786,6 +6782,10 @@
   {
     "name": "Striped Red Fedora",
     "rap": 3997
+  },
+  {
+    "name": "Traffic Cone",
+    "rap": 3995
   },
   {
     "name": "Thanksgiving Parade Balloon 2011: Fried Turkey Tel",
@@ -6822,10 +6822,6 @@
   {
     "name": "Violet Princess of the North",
     "rap": 3921
-  },
-  {
-    "name": "Verdant Crown",
-    "rap": 3911
   },
   {
     "name": "Blue Plaid Fedora",
@@ -6946,6 +6942,10 @@
   {
     "name": "8-Bit Phoenix Winged Knight Helmet",
     "rap": 3781
+  },
+  {
+    "name": "Verdant Crown",
+    "rap": 3777
   },
   {
     "name": "Icy Blue Viking Helm of Frozen Victory",
@@ -7092,6 +7092,10 @@
     "rap": 3615
   },
   {
+    "name": "Achievement Medal",
+    "rap": 3615
+  },
+  {
     "name": "The Tale of EPIC DUCK",
     "rap": 3613
   },
@@ -7142,10 +7146,6 @@
   {
     "name": "Bluesteel Shutter Shades",
     "rap": 3547
-  },
-  {
-    "name": "Achievement Medal",
-    "rap": 3542
   },
   {
     "name": "Raven Lightning Hood",
@@ -7248,10 +7248,6 @@
     "rap": 3324
   },
   {
-    "name": "Oozing Oscar",
-    "rap": 3321
-  },
-  {
     "name": "Icy Depths Fedora",
     "rap": 3318
   },
@@ -7296,6 +7292,10 @@
     "rap": 3281
   },
   {
+    "name": "Oozing Oscar",
+    "rap": 3280
+  },
+  {
     "name": "Violet Starry Sight",
     "rap": 3280
   },
@@ -7328,6 +7328,10 @@
     "rap": 3216
   },
   {
+    "name": "Bacon Face",
+    "rap": 3207
+  },
+  {
     "name": "Gold Visor",
     "rap": 3206
   },
@@ -7341,10 +7345,6 @@
   },
   {
     "name": "Exploding Lab Table",
-    "rap": 3174
-  },
-  {
-    "name": "Bacon Face",
     "rap": 3174
   },
   {
@@ -7489,10 +7489,14 @@
   },
   {
     "name": "Camo Commando",
-    "rap": 2991
+    "rap": 3011
   },
   {
     "name": "Pirate Santa",
+    "rap": 2988
+  },
+  {
+    "name": "Darksteel Katana of Ancient Illuminators",
     "rap": 2988
   },
   {
@@ -7506,10 +7510,6 @@
   {
     "name": "Starlight Shades",
     "rap": 2972
-  },
-  {
-    "name": "Darksteel Katana of Ancient Illuminators",
-    "rap": 2971
   },
   {
     "name": "Bald Eagle ",
@@ -7576,10 +7576,6 @@
     "rap": 2880
   },
   {
-    "name": "Elton John - Classic Hair",
-    "rap": 2879
-  },
-  {
     "name": "Yellow Dealy Boppers",
     "rap": 2877
   },
@@ -7589,6 +7585,10 @@
   },
   {
     "name": "Red Goof ",
+    "rap": 2871
+  },
+  {
+    "name": "Elton John - Classic Hair",
     "rap": 2871
   },
   {
@@ -7610,6 +7610,10 @@
   {
     "name": "Lost Boy of Winter",
     "rap": 2845
+  },
+  {
+    "name": "Cool Santa",
+    "rap": 2839
   },
   {
     "name": "Bloxy Cola Recycled Aluminum Cap",
@@ -7712,10 +7716,6 @@
     "rap": 2714
   },
   {
-    "name": "Cool Santa",
-    "rap": 2713
-  },
-  {
     "name": "Elton John - Feather Neck Piece",
     "rap": 2713
   },
@@ -7776,12 +7776,8 @@
     "rap": 2640
   },
   {
-    "name": "Iron Flying Viking",
-    "rap": 2637
-  },
-  {
     "name": "Sinister Branches",
-    "rap": 2622
+    "rap": 2625
   },
   {
     "name": "Skull of Robloxians Past",
@@ -7801,6 +7797,10 @@
   },
   {
     "name": "Tokyokhaos Giraffe",
+    "rap": 2594
+  },
+  {
+    "name": "Iron Flying Viking",
     "rap": 2594
   },
   {
@@ -8149,7 +8149,7 @@
   },
   {
     "name": "Blue Goof",
-    "rap": 2062
+    "rap": 2061
   },
   {
     "name": "Americat the Beautiful",
@@ -8240,12 +8240,12 @@
     "rap": 1964
   },
   {
-    "name": "Fried Egg Eye Patch",
-    "rap": 1961
+    "name": "Space Recon Helm",
+    "rap": 1962
   },
   {
-    "name": "Space Recon Helm",
-    "rap": 1960
+    "name": "Fried Egg Eye Patch",
+    "rap": 1961
   },
   {
     "name": "Purple Fiesta Sombrero",
@@ -8257,10 +8257,6 @@
   },
   {
     "name": "Bluesteel Egg of Genius",
-    "rap": 1943
-  },
-  {
-    "name": "Vans x The North Face Goggles",
     "rap": 1943
   },
   {
@@ -8284,6 +8280,10 @@
     "rap": 1929
   },
   {
+    "name": "Vans x The North Face Goggles",
+    "rap": 1924
+  },
+  {
     "name": "Gold Rose Headphones",
     "rap": 1923
   },
@@ -8304,12 +8304,12 @@
     "rap": 1912
   },
   {
-    "name": "Earth's Fire Headdress",
-    "rap": 1899
+    "name": "Molten Lava Wings",
+    "rap": 1906
   },
   {
-    "name": "Molten Lava Wings",
-    "rap": 1896
+    "name": "Earth's Fire Headdress",
+    "rap": 1899
   },
   {
     "name": "Panda Knit",
@@ -8340,12 +8340,12 @@
     "rap": 1848
   },
   {
-    "name": "Desert Airbreather",
-    "rap": 1820
+    "name": "Extraterrestrial Shades",
+    "rap": 1827
   },
   {
-    "name": "Extraterrestrial Shades",
-    "rap": 1803
+    "name": "Desert Airbreather",
+    "rap": 1820
   },
   {
     "name": "The Moon",
@@ -8357,7 +8357,7 @@
   },
   {
     "name": "White Ninja Headband of the Unimpeachable Soul",
-    "rap": 1786
+    "rap": 1787
   },
   {
     "name": "Captain Bluesteel",
@@ -8372,12 +8372,16 @@
     "rap": 1764
   },
   {
-    "name": "Extreme Snowboarder",
-    "rap": 1755
+    "name": "Pay Phone",
+    "rap": 1757
   },
   {
     "name": "Thrill Seeker",
     "rap": 1754
+  },
+  {
+    "name": "Extreme Snowboarder",
+    "rap": 1751
   },
   {
     "name": "BURBERRY LOLA BAG - NIMBUS 3.0",
@@ -8388,12 +8392,12 @@
     "rap": 1740
   },
   {
-    "name": "Pay Phone",
-    "rap": 1736
-  },
-  {
     "name": "Pirate Chicken",
     "rap": 1732
+  },
+  {
+    "name": "Snow Leopard Fedora",
+    "rap": 1728
   },
   {
     "name": "Valentine Bounce Boppers",
@@ -8424,16 +8428,16 @@
     "rap": 1718
   },
   {
+    "name": "Guardia Helm",
+    "rap": 1715
+  },
+  {
     "name": "Sorcus' Chair",
     "rap": 1714
   },
   {
     "name": "Googly Eye Shark Hat",
     "rap": 1712
-  },
-  {
-    "name": "Snow Leopard Fedora",
-    "rap": 1701
   },
   {
     "name": "Chillin' Headrow",
@@ -8444,16 +8448,12 @@
     "rap": 1694
   },
   {
-    "name": "Quadri-Skull Aura",
-    "rap": 1690
+    "name": "Toxic Urchin",
+    "rap": 1681
   },
   {
     "name": "The Requiem",
-    "rap": 1689
-  },
-  {
-    "name": "Toxic Urchin",
-    "rap": 1681
+    "rap": 1680
   },
   {
     "name": "Gold Tetramino of Mastery",
@@ -8462,10 +8462,6 @@
   {
     "name": "Farce of the Federation",
     "rap": 1676
-  },
-  {
-    "name": "Guardia Helm",
-    "rap": 1673
   },
   {
     "name": "Red Wizard Hat of Flames",
@@ -8496,6 +8492,10 @@
     "rap": 1649
   },
   {
+    "name": "Shaggy",
+    "rap": 1648
+  },
+  {
     "name": "Watermelon Samurai",
     "rap": 1646
   },
@@ -8508,10 +8508,6 @@
     "rap": 1638
   },
   {
-    "name": "Shaggy",
-    "rap": 1636
-  },
-  {
     "name": "Crocheted Cthulhu",
     "rap": 1625
   },
@@ -8522,6 +8518,10 @@
   {
     "name": "Lucky Clover Necklace",
     "rap": 1623
+  },
+  {
+    "name": "Quadri-Skull Aura",
+    "rap": 1622
   },
   {
     "name": "Target Hat",
@@ -8648,16 +8648,20 @@
     "rap": 1443
   },
   {
-    "name": "Tickets Tie",
-    "rap": 1442
-  },
-  {
     "name": "Vans Obstacle Backpack with Skateboard",
     "rap": 1438
   },
   {
     "name": "Green Ultimate Dragon Face",
     "rap": 1436
+  },
+  {
+    "name": "Ice Coldphones",
+    "rap": 1431
+  },
+  {
+    "name": "Tickets Tie",
+    "rap": 1430
   },
   {
     "name": "The Commissioner",
@@ -8680,16 +8684,16 @@
     "rap": 1423
   },
   {
+    "name": "Black Iron Branches",
+    "rap": 1423
+  },
+  {
     "name": "Eco Bot",
     "rap": 1417
   },
   {
     "name": "Forever 21 Candy n' Cake Cute Hat",
     "rap": 1414
-  },
-  {
-    "name": "Black Iron Branches",
-    "rap": 1410
   },
   {
     "name": "Brilliant Samurai",
@@ -8701,6 +8705,10 @@
   },
   {
     "name": "The Axe of Undoing: A Walmart Exclusive",
+    "rap": 1398
+  },
+  {
+    "name": "McLaren Racing Backpack ",
     "rap": 1398
   },
   {
@@ -8718,10 +8726,6 @@
   {
     "name": "Fiesta Sombrero",
     "rap": 1385
-  },
-  {
-    "name": "Ice Coldphones",
-    "rap": 1384
   },
   {
     "name": "American Baseball Cap",
@@ -8742,10 +8746,6 @@
   {
     "name": "Starry Sleeping Cap",
     "rap": 1365
-  },
-  {
-    "name": "McLaren Racing Backpack ",
-    "rap": 1364
   },
   {
     "name": "Sk9r Boi",
@@ -8813,7 +8813,7 @@
   },
   {
     "name": "Ultimate Victory",
-    "rap": 1307
+    "rap": 1316
   },
   {
     "name": "Crimson Bloom Pauldrons",
@@ -8830,6 +8830,10 @@
   {
     "name": "Apple Pie",
     "rap": 1298
+  },
+  {
+    "name": "Valentine's Day 2012 Cap",
+    "rap": 1293
   },
   {
     "name": "BURBERRY LOLA BAG - NIMBUS 1.0",
@@ -8916,12 +8920,12 @@
     "rap": 1245
   },
   {
-    "name": "Gingerbread Headrow",
-    "rap": 1238
+    "name": "Neon Party Mask",
+    "rap": 1241
   },
   {
-    "name": "Neon Party Mask",
-    "rap": 1235
+    "name": "Gingerbread Headrow",
+    "rap": 1238
   },
   {
     "name": "Zebra Bow Tie",
@@ -9000,10 +9004,6 @@
     "rap": 1186
   },
   {
-    "name": "Valentine's Day 2012 Cap",
-    "rap": 1172
-  },
-  {
     "name": "Korblox Ice Zombie",
     "rap": 1171
   },
@@ -9032,12 +9032,12 @@
     "rap": 1149
   },
   {
-    "name": "White Fedora - George Ezra",
-    "rap": 1144
-  },
-  {
     "name": "Duskeye Egg of the Crossroads",
     "rap": 1135
+  },
+  {
+    "name": "White Fedora - George Ezra",
+    "rap": 1134
   },
   {
     "name": "Ruby Serpent Mummy Mask",
@@ -9080,10 +9080,6 @@
     "rap": 1092
   },
   {
-    "name": "Noob Attack: Fallen Artemis Fatality",
-    "rap": 1092
-  },
-  {
     "name": "Noob Assist: Basketball Buddy",
     "rap": 1083
   },
@@ -9094,6 +9090,10 @@
   {
     "name": "Retro Pattern Shades",
     "rap": 1079
+  },
+  {
+    "name": "Noob Attack: Fallen Artemis Fatality",
+    "rap": 1078
   },
   {
     "name": "Naval Brigade",
@@ -9172,6 +9172,10 @@
     "rap": 991
   },
   {
+    "name": "Outrageous Builders Club Hard Hat",
+    "rap": 990
+  },
+  {
     "name": "Earth Day 2011 Tie",
     "rap": 974
   },
@@ -9190,10 +9194,6 @@
   {
     "name": "Candy Corn Knit",
     "rap": 966
-  },
-  {
-    "name": "Outrageous Builders Club Hard Hat",
-    "rap": 965
   },
   {
     "name": "Noob Assist: Fearless Filmer",
@@ -9220,10 +9220,6 @@
     "rap": 955
   },
   {
-    "name": "Deluxe Game Headset",
-    "rap": 953
-  },
-  {
     "name": "Jade Warrior",
     "rap": 953
   },
@@ -9238,6 +9234,10 @@
   {
     "name": "TH Monogram Hat",
     "rap": 944
+  },
+  {
+    "name": "Deluxe Game Headset",
+    "rap": 933
   },
   {
     "name": "Noob Assist: Sandwich Scramble",
@@ -9258,6 +9258,10 @@
   {
     "name": "Man City Crown",
     "rap": 908
+  },
+  {
+    "name": "Tailflipped Hat",
+    "rap": 901
   },
   {
     "name": "Captain Steampunk",
@@ -9292,10 +9296,6 @@
     "rap": 872
   },
   {
-    "name": "Tailflipped Hat",
-    "rap": 872
-  },
-  {
     "name": "Snowflake Winter Cap",
     "rap": 867
   },
@@ -9312,10 +9312,6 @@
     "rap": 856
   },
   {
-    "name": "Chill Cap",
-    "rap": 855
-  },
-  {
     "name": "Golden Butterfly Wings - Mariah Carey",
     "rap": 852
   },
@@ -9330,6 +9326,10 @@
   {
     "name": "Turbo Builders Club Hard Hat",
     "rap": 845
+  },
+  {
+    "name": "Chill Cap",
+    "rap": 842
   },
   {
     "name": "Noob Assist: Gingerbread Gratitude",
@@ -9368,12 +9368,16 @@
     "rap": 798
   },
   {
-    "name": "Tommy Hilfiger Ugly Sweater",
-    "rap": 792
+    "name": "Back Axe Guitar",
+    "rap": 794
   },
   {
     "name": "Lampshade",
-    "rap": 786
+    "rap": 793
+  },
+  {
+    "name": "Tommy Hilfiger Ugly Sweater",
+    "rap": 792
   },
   {
     "name": "Gucci Feather and Crystals Headpiece",
@@ -9381,10 +9385,6 @@
   },
   {
     "name": "Golden Pilgrim Hat",
-    "rap": 783
-  },
-  {
-    "name": "Back Axe Guitar",
     "rap": 783
   },
   {
@@ -9405,7 +9405,7 @@
   },
   {
     "name": "Ember Guardia",
-    "rap": 749
+    "rap": 744
   },
   {
     "name": "Tortegga",
@@ -9488,6 +9488,10 @@
     "rap": 657
   },
   {
+    "name": "Royal Rabbit Ears",
+    "rap": 655
+  },
+  {
     "name": "iEgg",
     "rap": 654
   },
@@ -9500,10 +9504,6 @@
     "rap": 650
   },
   {
-    "name": "Royal Rabbit Ears",
-    "rap": 648
-  },
-  {
     "name": "Gilded Fabergé Egg of Bygone Days",
     "rap": 645
   },
@@ -9512,16 +9512,16 @@
     "rap": 643
   },
   {
+    "name": "Wings of Shadow",
+    "rap": 642
+  },
+  {
     "name": "NFL Draft Chain",
     "rap": 641
   },
   {
     "name": "Fuzzy Fox Earmuffs",
     "rap": 637
-  },
-  {
-    "name": "Wings of Shadow",
-    "rap": 635
   },
   {
     "name": "Gucci Headband",
@@ -9564,10 +9564,6 @@
     "rap": 616
   },
   {
-    "name": "Solar System Aura",
-    "rap": 611
-  },
-  {
     "name": "Katana Traveling Pack",
     "rap": 610
   },
@@ -9578,6 +9574,10 @@
   {
     "name": "Noob Attack: Laser Scythe Scuffle",
     "rap": 605
+  },
+  {
+    "name": "Solar System Aura",
+    "rap": 604
   },
   {
     "name": "Dreamweaver Fabergé Egg",
@@ -9645,7 +9645,7 @@
   },
   {
     "name": "Pizza Bandit",
-    "rap": 533
+    "rap": 530
   },
   {
     "name": "Tereggcotta Flower Pot",
@@ -9697,7 +9697,7 @@
   },
   {
     "name": "Pumpkin Piephones",
-    "rap": 467
+    "rap": 470
   },
   {
     "name": "Ralph Lauren Stadium Backpack",
@@ -9732,10 +9732,6 @@
     "rap": 449
   },
   {
-    "name": "Zeno's Egg of Paradox",
-    "rap": 447
-  },
-  {
     "name": "Halloween Boo Bow Beanie",
     "rap": 447
   },
@@ -9748,12 +9744,16 @@
     "rap": 446
   },
   {
-    "name": "Recycled Cardboard Scarf",
+    "name": "Zeno's Egg of Paradox",
     "rap": 445
   },
   {
     "name": "Tabby Egg",
     "rap": 443
+  },
+  {
+    "name": "Recycled Cardboard Scarf",
+    "rap": 441
   },
   {
     "name": "Elevated Egg of the Eyrie",
@@ -9781,7 +9781,7 @@
   },
   {
     "name": "Purple Crazy Glasses",
-    "rap": 410
+    "rap": 412
   },
   {
     "name": "Cataclysmic Egg",
@@ -9789,7 +9789,7 @@
   },
   {
     "name": "Rain Bophones",
-    "rap": 401
+    "rap": 405
   },
   {
     "name": "Egg of Epic Growth",
@@ -9884,6 +9884,10 @@
     "rap": 337
   },
   {
+    "name": "Cake Topper",
+    "rap": 335
+  },
+  {
     "name": "Deviled Egg",
     "rap": 333
   },
@@ -9892,7 +9896,7 @@
     "rap": 331
   },
   {
-    "name": "Cake Topper",
+    "name": "Party Fedora ",
     "rap": 329
   },
   {
@@ -9908,20 +9912,16 @@
     "rap": 326
   },
   {
-    "name": "Party Fedora ",
-    "rap": 323
-  },
-  {
-    "name": "Brainfreeze Egg",
-    "rap": 321
+    "name": "Brown Gucci Blondie Bag (3.0)",
+    "rap": 324
   },
   {
     "name": "Egg of Partnership",
     "rap": 320
   },
   {
-    "name": "Brown Gucci Blondie Bag (3.0)",
-    "rap": 320
+    "name": "Brainfreeze Egg",
+    "rap": 319
   },
   {
     "name": "Eggy Pop",
@@ -9937,7 +9937,7 @@
   },
   {
     "name": "Roblox Innovation Awards 24 Ribbon Wings",
-    "rap": 307
+    "rap": 311
   },
   {
     "name": "Gucci Dionysus Bag",
@@ -9948,8 +9948,16 @@
     "rap": 305
   },
   {
+    "name": "Epic Egg",
+    "rap": 305
+  },
+  {
     "name": "TH Monogram Backpack",
     "rap": 305
+  },
+  {
+    "name": "Gucci Sunglasses with Crystals",
+    "rap": 304
   },
   {
     "name": "TH Calavera Bag",
@@ -9968,7 +9976,7 @@
     "rap": 302
   },
   {
-    "name": "Fried Chicken Egg",
+    "name": "Saber Boss Egg",
     "rap": 301
   },
   {
@@ -9976,16 +9984,12 @@
     "rap": 300
   },
   {
-    "name": "Saber Boss Egg",
-    "rap": 300
-  },
-  {
     "name": "Gucci Geometric Bag",
     "rap": 300
   },
   {
-    "name": "Gucci Sunglasses with Crystals",
-    "rap": 300
+    "name": "Fried Chicken Egg",
+    "rap": 299
   },
   {
     "name": "GucciGhost Bag",
@@ -10004,7 +10008,7 @@
     "rap": 297
   },
   {
-    "name": "Epic Egg",
+    "name": "Party Unicorn Floatie",
     "rap": 297
   },
   {
@@ -10020,15 +10024,19 @@
     "rap": 296
   },
   {
-    "name": "Despacitegg",
-    "rap": 296
-  },
-  {
     "name": "Terrordactyl Egg",
     "rap": 295
   },
   {
-    "name": "Party Unicorn Floatie",
+    "name": "Sugar Shades",
+    "rap": 295
+  },
+  {
+    "name": "Egg of Hidden Treasures",
+    "rap": 295
+  },
+  {
+    "name": "Despacitegg",
     "rap": 295
   },
   {
@@ -10044,11 +10052,11 @@
     "rap": 294
   },
   {
-    "name": "Egg of Hidden Treasures",
+    "name": "Basic Egg 2014",
     "rap": 293
   },
   {
-    "name": "Eggraging Shark of the Sea",
+    "name": "Goldrow",
     "rap": 293
   },
   {
@@ -10068,15 +10076,15 @@
     "rap": 292
   },
   {
-    "name": "Sugar Shades",
+    "name": "Eggraging Shark of the Sea",
     "rap": 292
   },
   {
-    "name": "Basic Egg 2014",
+    "name": "Souvenir Egg",
     "rap": 291
   },
   {
-    "name": "Souvenir Egg",
+    "name": "Tiny Tank Egg",
     "rap": 291
   },
   {
@@ -10088,11 +10096,11 @@
     "rap": 290
   },
   {
-    "name": "Teapot Egg",
+    "name": "Cannonical Egg",
     "rap": 289
   },
   {
-    "name": "Goldrow",
+    "name": "Frosting Flyers",
     "rap": 289
   },
   {
@@ -10100,16 +10108,12 @@
     "rap": 288
   },
   {
-    "name": "Tiny Tank Egg",
+    "name": "Molten Meteoric Core Egg",
     "rap": 287
   },
   {
-    "name": "Frosting Flyers",
-    "rap": 286
-  },
-  {
-    "name": "Cannonical Egg",
-    "rap": 285
+    "name": "Teapot Egg",
+    "rap": 287
   },
   {
     "name": "Spider Antlers",
@@ -10144,6 +10148,10 @@
     "rap": 282
   },
   {
+    "name": "Specular Egg of Red, No Blue",
+    "rap": 281
+  },
+  {
     "name": "Egg of Verticality",
     "rap": 281
   },
@@ -10168,10 +10176,6 @@
     "rap": 277
   },
   {
-    "name": "Molten Meteoric Core Egg",
-    "rap": 277
-  },
-  {
     "name": "Catrina Dia de Muertos Mask",
     "rap": 277
   },
@@ -10189,10 +10193,6 @@
   },
   {
     "name": "Egg of Equinox: Day",
-    "rap": 275
-  },
-  {
-    "name": "Specular Egg of Red, No Blue",
     "rap": 275
   },
   {
@@ -10216,6 +10216,14 @@
     "rap": 272
   },
   {
+    "name": "Inkwell Egg",
+    "rap": 272
+  },
+  {
+    "name": "Catrin Dia de Muertos Mask",
+    "rap": 271
+  },
+  {
     "name": "Unassuming Egg of Shyness",
     "rap": 269
   },
@@ -10224,20 +10232,12 @@
     "rap": 267
   },
   {
+    "name": "Rocket Eggscape",
+    "rap": 263
+  },
+  {
     "name": "Tallaheggsee, Zombie Slayer",
     "rap": 262
-  },
-  {
-    "name": "Catrin Dia de Muertos Mask",
-    "rap": 259
-  },
-  {
-    "name": "Rocket Eggscape",
-    "rap": 259
-  },
-  {
-    "name": "Inkwell Egg",
-    "rap": 251
   },
   {
     "name": "Eggo-trip",
